@@ -1,5 +1,5 @@
 # Citation File Format 1.2.0 - https://citation-file-format.github.io
-# FILL IN before you publish: the archive URL, the Zenodo DOI and the arXiv id (marked FILL-IN below).
+# FILL IN after the arXiv posting: the arXiv id (marked FILL-IN below).
 cff-version: 1.2.0
 message: "If you use this code or these certificates, please cite the paper (see preferred-citation)."
 title: "Exact Pauli-envelope loss-and-fault frontiers for interleaved triangular colour-code circuits, with Lean 4 certificates at d = 3, 5"
@@ -25,10 +25,13 @@ license:
   - CC-BY-4.0
 repository-code: "https://github.com/Thatguyluis/colour-code-loss-frontiers"
 url: "https://github.com/Thatguyluis/colour-code-loss-frontiers"
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.FILL-IN"
-#     description: "The archived version of this release"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25397880"
+    description: "The archived version 1.0.0 of this release (Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.25397879"
+    description: "All versions (Zenodo concept DOI)"
 preferred-citation:
   type: article
   title: "Exact Pauli-envelope loss-and-fault frontiers for interleaved triangular colour-code circuits, with Lean 4 certificates at d = 3, 5"

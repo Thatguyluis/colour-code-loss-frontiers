@@ -1,5 +1,7 @@
 # Loss-and-fault frontiers for the triangular colour code
 
+Archived version 1.0.0: DOI [10.5281/zenodo.25397880](https://doi.org/10.5281/zenodo.25397880). All versions: [10.5281/zenodo.25397879](https://doi.org/10.5281/zenodo.25397879).
+
 This archive holds the code, the data and the Lean 4 certificates for the paper
 **"Exact Pauli-envelope loss-and-fault frontiers for interleaved triangular
 colour-code circuits, with Lean 4 certificates at d = 3, 5"** (December 2026). The paper is in
