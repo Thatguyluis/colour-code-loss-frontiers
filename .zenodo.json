@@ -1,0 +1,31 @@
+{
+  "title": "Exact Pauli-envelope loss-and-fault frontiers for interleaved triangular colour-code circuits, with Lean 4 certificates at d = 3, 5 (code, data and Lean certificates)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Vasquez, Luis",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>Python solvers, a C enumerator and Lean 4 certificates for the paper &quot;Exact Pauli-envelope loss-and-fault frontiers for interleaved triangular colour-code circuits, with Lean 4 certificates at d = 3, 5&quot;.</p><p>The archive holds: an exact solver for the linearized Pauli-envelope frontier D_env(n_l) of static CSS extraction circuits; a Pauli-frame replica that checks it; an exhaustive C enumeration of all 468,433,740 valid depth-6 two-ancilla extraction schedules of the distance-3 triangular colour code, with an exact weight-2 check in both memory bases; the schedule files for the colour code at d = 3, 5 and 7; the frontier results of the six certified table rows, in both memory bases (twelve frontier files: colour code at d = 3 and 5, rotated surface code at d = 3), with the commands that recompute the rows that are computed only (colour code: the first CP-SAT schedule at d = 5 and the best-found schedule at d = 7; rotated surface code: d = 5 and the d = 3 Mid-SWAP row); and twelve Lean 4 certificate files (core Lean 4.37.1, no Mathlib) that build the circuit from the schedule inside Lean and give finite-instance certificates for the rows of the paper's tables that are marked as certified.</p><p>The paper states the model, the scope limits and the trusted computing base. The code is under the MIT licence and the paper text under CC BY 4.0; see LICENSE.</p><p>This work was done with the help of AI systems. Claude (Anthropic) derived the arguments, wrote the code, ran the computations and drafted the text; Gemini (Google) read every draft as an adversarial reviewer. The references were gathered with AI help and each one was then checked against the published record; the record is REFERENCES_CHECKED.md in this archive. The author is answerable for the work: if an error is found, he will correct it or withdraw the claim. This work has not been peer reviewed, and no independent human researcher has yet audited the Lean files or re-run the code.</p>",
+  "keywords": [
+    "quantum error correction",
+    "colour code",
+    "atom loss",
+    "erasure",
+    "neutral atoms",
+    "syndrome extraction",
+    "Lean 4",
+    "formal verification"
+  ],
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2603.04156",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

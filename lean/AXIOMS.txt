@@ -1,0 +1,671 @@
+# Axiom sweep over all 168 theorems of the twelve certificate files
+# Produced by: lake env lean Loss/AxiomSweep.lean   (18 December 2026)
+# Every theorem depends on propext, Classical.choice, Quot.sound and its own
+# native_decide axiom, on no other axiom. sorryAx appears nowhere.
+
+'Loss.CC3.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.CC3.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3.sup_valid._native.native_decide.ax_1_1]
+'Loss.CC3.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3.schedule_valid._native.native_decide.ax_1_1]
+'Loss.CC3.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3.lower_0._native.native_decide.ax_1_1]
+'Loss.CC3.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3.upper_0._native.native_decide.ax_1_1]
+'Loss.CC3.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3.lower_1._native.native_decide.ax_1_1]
+'Loss.CC3.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3.upper_1._native.native_decide.ax_1_1]
+'Loss.CC3.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3.witness_1._native.native_decide.ax_1_1]
+'Loss.CC3.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3.upper_2._native.native_decide.ax_1_1]
+'Loss.CC3.rep_2' depends on axioms: [propext, Classical.choice, Quot.sound, Loss.CC3.rep_2._native.native_decide.ax_1_1]
+'Loss.CC3.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3.witness_2._native.native_decide.ax_1_1]
+'Loss.CC3B.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.CC3B.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.sup_valid._native.native_decide.ax_1_1]
+'Loss.CC3B.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.schedule_valid._native.native_decide.ax_1_1]
+'Loss.CC3B.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.lower_0._native.native_decide.ax_1_1]
+'Loss.CC3B.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.upper_0._native.native_decide.ax_1_1]
+'Loss.CC3B.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.lower_1._native.native_decide.ax_1_1]
+'Loss.CC3B.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.upper_1._native.native_decide.ax_1_1]
+'Loss.CC3B.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.witness_1._native.native_decide.ax_1_1]
+'Loss.CC3B.lower_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.lower_2._native.native_decide.ax_1_1]
+'Loss.CC3B.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.upper_2._native.native_decide.ax_1_1]
+'Loss.CC3B.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.witness_2._native.native_decide.ax_1_1]
+'Loss.CC3B.upper_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.upper_3._native.native_decide.ax_1_1]
+'Loss.CC3B.erased_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.erased_3._native.native_decide.ax_1_1]
+'Loss.CC3B.witness_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3B.witness_3._native.native_decide.ax_1_1]
+'Loss.CC3BX.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.CC3BX.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.sup_valid._native.native_decide.ax_1_1]
+'Loss.CC3BX.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.schedule_valid._native.native_decide.ax_1_1]
+'Loss.CC3BX.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.lower_0._native.native_decide.ax_1_1]
+'Loss.CC3BX.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.upper_0._native.native_decide.ax_1_1]
+'Loss.CC3BX.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.lower_1._native.native_decide.ax_1_1]
+'Loss.CC3BX.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.upper_1._native.native_decide.ax_1_1]
+'Loss.CC3BX.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.witness_1._native.native_decide.ax_1_1]
+'Loss.CC3BX.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.upper_2._native.native_decide.ax_1_1]
+'Loss.CC3BX.rep_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.rep_2._native.native_decide.ax_1_1]
+'Loss.CC3BX.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3BX.witness_2._native.native_decide.ax_1_1]
+'Loss.CC3C.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.CC3C.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.sup_valid._native.native_decide.ax_1_1]
+'Loss.CC3C.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.schedule_valid._native.native_decide.ax_1_1]
+'Loss.CC3C.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.lower_0._native.native_decide.ax_1_1]
+'Loss.CC3C.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.upper_0._native.native_decide.ax_1_1]
+'Loss.CC3C.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.lower_1._native.native_decide.ax_1_1]
+'Loss.CC3C.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.upper_1._native.native_decide.ax_1_1]
+'Loss.CC3C.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.witness_1._native.native_decide.ax_1_1]
+'Loss.CC3C.lower_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.lower_2._native.native_decide.ax_1_1]
+'Loss.CC3C.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.upper_2._native.native_decide.ax_1_1]
+'Loss.CC3C.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.witness_2._native.native_decide.ax_1_1]
+'Loss.CC3C.upper_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.upper_3._native.native_decide.ax_1_1]
+'Loss.CC3C.erased_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.erased_3._native.native_decide.ax_1_1]
+'Loss.CC3C.witness_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3C.witness_3._native.native_decide.ax_1_1]
+'Loss.CC3CX.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.CC3CX.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.sup_valid._native.native_decide.ax_1_1]
+'Loss.CC3CX.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.schedule_valid._native.native_decide.ax_1_1]
+'Loss.CC3CX.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.lower_0._native.native_decide.ax_1_1]
+'Loss.CC3CX.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.upper_0._native.native_decide.ax_1_1]
+'Loss.CC3CX.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.lower_1._native.native_decide.ax_1_1]
+'Loss.CC3CX.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.upper_1._native.native_decide.ax_1_1]
+'Loss.CC3CX.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.witness_1._native.native_decide.ax_1_1]
+'Loss.CC3CX.lower_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.lower_2._native.native_decide.ax_1_1]
+'Loss.CC3CX.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.upper_2._native.native_decide.ax_1_1]
+'Loss.CC3CX.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.witness_2._native.native_decide.ax_1_1]
+'Loss.CC3CX.upper_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.upper_3._native.native_decide.ax_1_1]
+'Loss.CC3CX.erased_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.erased_3._native.native_decide.ax_1_1]
+'Loss.CC3CX.witness_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3CX.witness_3._native.native_decide.ax_1_1]
+'Loss.CC3X.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.CC3X.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.sup_valid._native.native_decide.ax_1_1]
+'Loss.CC3X.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.schedule_valid._native.native_decide.ax_1_1]
+'Loss.CC3X.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.lower_0._native.native_decide.ax_1_1]
+'Loss.CC3X.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.upper_0._native.native_decide.ax_1_1]
+'Loss.CC3X.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.lower_1._native.native_decide.ax_1_1]
+'Loss.CC3X.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.upper_1._native.native_decide.ax_1_1]
+'Loss.CC3X.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.witness_1._native.native_decide.ax_1_1]
+'Loss.CC3X.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.upper_2._native.native_decide.ax_1_1]
+'Loss.CC3X.rep_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.rep_2._native.native_decide.ax_1_1]
+'Loss.CC3X.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC3X.witness_2._native.native_decide.ax_1_1]
+'Loss.CC5.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.CC5.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.sup_valid._native.native_decide.ax_1_1]
+'Loss.CC5.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.schedule_valid._native.native_decide.ax_1_1]
+'Loss.CC5.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.lower_0._native.native_decide.ax_1_1]
+'Loss.CC5.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.upper_0._native.native_decide.ax_1_1]
+'Loss.CC5.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.lower_1._native.native_decide.ax_1_1]
+'Loss.CC5.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.upper_1._native.native_decide.ax_1_1]
+'Loss.CC5.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.witness_1._native.native_decide.ax_1_1]
+'Loss.CC5.lower_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.lower_2._native.native_decide.ax_1_1]
+'Loss.CC5.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.upper_2._native.native_decide.ax_1_1]
+'Loss.CC5.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.witness_2._native.native_decide.ax_1_1]
+'Loss.CC5.lower_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.lower_3._native.native_decide.ax_1_1]
+'Loss.CC5.upper_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.upper_3._native.native_decide.ax_1_1]
+'Loss.CC5.witness_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.witness_3._native.native_decide.ax_1_1]
+'Loss.CC5.upper_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.upper_4._native.native_decide.ax_1_1]
+'Loss.CC5.rep_4' depends on axioms: [propext, Classical.choice, Quot.sound, Loss.CC5.rep_4._native.native_decide.ax_1_1]
+'Loss.CC5.witness_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5.witness_4._native.native_decide.ax_1_1]
+'Loss.CC5B.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.CC5B.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.sup_valid._native.native_decide.ax_1_1]
+'Loss.CC5B.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.schedule_valid._native.native_decide.ax_1_1]
+'Loss.CC5B.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.lower_0._native.native_decide.ax_1_1]
+'Loss.CC5B.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.upper_0._native.native_decide.ax_1_1]
+'Loss.CC5B.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.lower_1._native.native_decide.ax_1_1]
+'Loss.CC5B.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.upper_1._native.native_decide.ax_1_1]
+'Loss.CC5B.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.witness_1._native.native_decide.ax_1_1]
+'Loss.CC5B.lower_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.lower_2._native.native_decide.ax_1_1]
+'Loss.CC5B.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.upper_2._native.native_decide.ax_1_1]
+'Loss.CC5B.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.witness_2._native.native_decide.ax_1_1]
+'Loss.CC5B.lower_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.lower_3._native.native_decide.ax_1_1]
+'Loss.CC5B.upper_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.upper_3._native.native_decide.ax_1_1]
+'Loss.CC5B.witness_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.witness_3._native.native_decide.ax_1_1]
+'Loss.CC5B.upper_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.upper_4._native.native_decide.ax_1_1]
+'Loss.CC5B.rep_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.rep_4._native.native_decide.ax_1_1]
+'Loss.CC5B.witness_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5B.witness_4._native.native_decide.ax_1_1]
+'Loss.CC5BX.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.CC5BX.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.sup_valid._native.native_decide.ax_1_1]
+'Loss.CC5BX.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.schedule_valid._native.native_decide.ax_1_1]
+'Loss.CC5BX.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.lower_0._native.native_decide.ax_1_1]
+'Loss.CC5BX.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.upper_0._native.native_decide.ax_1_1]
+'Loss.CC5BX.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.lower_1._native.native_decide.ax_1_1]
+'Loss.CC5BX.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.upper_1._native.native_decide.ax_1_1]
+'Loss.CC5BX.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.witness_1._native.native_decide.ax_1_1]
+'Loss.CC5BX.lower_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.lower_2._native.native_decide.ax_1_1]
+'Loss.CC5BX.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.upper_2._native.native_decide.ax_1_1]
+'Loss.CC5BX.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.witness_2._native.native_decide.ax_1_1]
+'Loss.CC5BX.lower_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.lower_3._native.native_decide.ax_1_1]
+'Loss.CC5BX.upper_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.upper_3._native.native_decide.ax_1_1]
+'Loss.CC5BX.witness_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.witness_3._native.native_decide.ax_1_1]
+'Loss.CC5BX.upper_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.upper_4._native.native_decide.ax_1_1]
+'Loss.CC5BX.rep_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.rep_4._native.native_decide.ax_1_1]
+'Loss.CC5BX.witness_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5BX.witness_4._native.native_decide.ax_1_1]
+'Loss.CC5X.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.CC5X.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.sup_valid._native.native_decide.ax_1_1]
+'Loss.CC5X.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.schedule_valid._native.native_decide.ax_1_1]
+'Loss.CC5X.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.lower_0._native.native_decide.ax_1_1]
+'Loss.CC5X.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.upper_0._native.native_decide.ax_1_1]
+'Loss.CC5X.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.lower_1._native.native_decide.ax_1_1]
+'Loss.CC5X.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.upper_1._native.native_decide.ax_1_1]
+'Loss.CC5X.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.witness_1._native.native_decide.ax_1_1]
+'Loss.CC5X.lower_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.lower_2._native.native_decide.ax_1_1]
+'Loss.CC5X.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.upper_2._native.native_decide.ax_1_1]
+'Loss.CC5X.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.witness_2._native.native_decide.ax_1_1]
+'Loss.CC5X.upper_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.upper_3._native.native_decide.ax_1_1]
+'Loss.CC5X.rep_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.rep_3._native.native_decide.ax_1_1]
+'Loss.CC5X.witness_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.CC5X.witness_3._native.native_decide.ax_1_1]
+'Loss.SC3.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.SC3.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.sup_valid._native.native_decide.ax_1_1]
+'Loss.SC3.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.schedule_valid._native.native_decide.ax_1_1]
+'Loss.SC3.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.lower_0._native.native_decide.ax_1_1]
+'Loss.SC3.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.upper_0._native.native_decide.ax_1_1]
+'Loss.SC3.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.lower_1._native.native_decide.ax_1_1]
+'Loss.SC3.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.upper_1._native.native_decide.ax_1_1]
+'Loss.SC3.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.witness_1._native.native_decide.ax_1_1]
+'Loss.SC3.lower_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.lower_2._native.native_decide.ax_1_1]
+'Loss.SC3.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.upper_2._native.native_decide.ax_1_1]
+'Loss.SC3.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.witness_2._native.native_decide.ax_1_1]
+'Loss.SC3.upper_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.upper_3._native.native_decide.ax_1_1]
+'Loss.SC3.erased_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.erased_3._native.native_decide.ax_1_1]
+'Loss.SC3.witness_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3.witness_3._native.native_decide.ax_1_1]
+'Loss.SC3X.lambda_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.lambda_invisible._native.native_decide.ax_1_1]
+'Loss.SC3X.sup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.sup_valid._native.native_decide.ax_1_1]
+'Loss.SC3X.schedule_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.schedule_valid._native.native_decide.ax_1_1]
+'Loss.SC3X.lower_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.lower_0._native.native_decide.ax_1_1]
+'Loss.SC3X.upper_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.upper_0._native.native_decide.ax_1_1]
+'Loss.SC3X.lower_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.lower_1._native.native_decide.ax_1_1]
+'Loss.SC3X.upper_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.upper_1._native.native_decide.ax_1_1]
+'Loss.SC3X.witness_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.witness_1._native.native_decide.ax_1_1]
+'Loss.SC3X.lower_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.lower_2._native.native_decide.ax_1_1]
+'Loss.SC3X.upper_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.upper_2._native.native_decide.ax_1_1]
+'Loss.SC3X.witness_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.witness_2._native.native_decide.ax_1_1]
+'Loss.SC3X.upper_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.upper_3._native.native_decide.ax_1_1]
+'Loss.SC3X.erased_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.erased_3._native.native_decide.ax_1_1]
+'Loss.SC3X.witness_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Loss.SC3X.witness_3._native.native_decide.ax_1_1]

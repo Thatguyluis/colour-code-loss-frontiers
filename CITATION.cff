@@ -1,0 +1,43 @@
+# Citation File Format 1.2.0 - https://citation-file-format.github.io
+# FILL IN before you publish: the archive URL, the Zenodo DOI and the arXiv id (marked FILL-IN below).
+cff-version: 1.2.0
+message: "If you use this code or these certificates, please cite the paper (see preferred-citation)."
+title: "Exact Pauli-envelope loss-and-fault frontiers for interleaved triangular colour-code circuits, with Lean 4 certificates at d = 3, 5"
+abstract: "Python solvers, a C enumerator and Lean 4 certificates for the exact linearized Pauli-envelope loss-and-fault frontiers of two-round, two-ancilla-per-face triangular colour-code syndrome extraction under skip-gate atom loss."
+type: software
+version: 1.0.0
+date-released: "2026-12-18"
+authors:
+  - family-names: "Vasquez"
+    given-names: "Luis"
+    # orcid: "https://orcid.org/FILL-IN"          # add if you have one
+    # affiliation: "Independent researcher"
+keywords:
+  - quantum error correction
+  - colour code
+  - atom loss
+  - erasure
+  - neutral atoms
+  - Lean 4
+  - formal verification
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/Thatguyluis/colour-code-loss-frontiers"
+url: "https://github.com/Thatguyluis/colour-code-loss-frontiers"
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.FILL-IN"
+#     description: "The archived version of this release"
+preferred-citation:
+  type: article
+  title: "Exact Pauli-envelope loss-and-fault frontiers for interleaved triangular colour-code circuits, with Lean 4 certificates at d = 3, 5"
+  authors:
+    - family-names: "Vasquez"
+      given-names: "Luis"
+  year: 2026
+  # journal: "arXiv"
+  # identifiers:
+  #   - type: other
+  #     value: "arXiv:FILL-IN"
+  #     description: "arXiv identifier, after the paper is posted"

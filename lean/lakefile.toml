@@ -1,0 +1,6 @@
+name = "Loss"
+version = "0.1.0"
+defaultTargets = ["Loss"]
+
+[[lean_lib]]
+name = "Loss"
